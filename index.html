@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>RGUKT Campus Canteen</h1>
+    <p>Welcome to our Campus Canteen!</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#variables">Variables</a>
+        <a href="#functions">Functions</a>
+        <a href="#events">Events</a>
+        <a href="#triggers">Event Triggers</a>
+        <a href="#popups">Popup Boxes</a>
+        <a href="#menu">Food Menu</a>
+    </nav>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>This webpage demonstrates JavaScript concepts using a Campus Canteen Ordering System.</p>
+    </section>
+
+    <section id="variables">
+        <h2>1. JavaScript Variables and Scope</h2>
+
+        <p>Variables are used to store data.</p>
+        <p>var: Can be redeclared and reassigned.</p>
+        <p>let: Can be reassigned but cannot be redeclared in the same scope.</p>
+        <p>const: Cannot be reassigned.</p>
+
+        <button onclick="showVariables()">Explore Variable Scope</button>
+
+        <p id="variableResult"></p>
+    </section>
+
+    <section id="functions">
+        <h2>2. JavaScript Functions</h2>
+
+        <p>A function is a reusable block of code used to perform a task.</p>
+
+        <button onclick="runDeclaration()">Function Declaration</button>
+        <button onclick="runExpression()">Function Expression</button>
+        <button onclick="runArrow()">Arrow Function</button>
+        <button id="anonymousButton">Anonymous Function</button>
+        <button onclick="runIIFE()">IIFE</button>
+
+        <p id="functionResult"></p>
+    </section>
+
+    <section id="events">
+        <h2>3. JavaScript Events</h2>
+
+        <p>Events are actions performed by the user, such as clicking or typing.</p>
+
+        <button id="mouseButton">Move Mouse Over Me</button>
+
+        <p id="eventResult"></p>
+
+        <h3>Keyboard Event</h3>
+        <p>Press any key on your keyboard:</p>
+        <p id="keyResult"></p>
+
+        <h3>Search Food</h3>
+        <input type="text" id="searchBox" placeholder="Enter food name">
+        <p id="searchResult"></p>
+
+        <h3>Form Event</h3>
+        <form id="demoForm">
+            <input type="text" id="demoName" placeholder="Enter your name" required>
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="formResult"></p>
+    </section>
+
+    <section id="triggers">
+        <h2>4. JavaScript Event Triggers</h2>
+
+        <p>Event handling allows JavaScript to perform actions when an event occurs.</p>
+
+        <button onclick="inlineMessage()">Inline Event</button>
+        <button id="domButton">DOM Event Property</button>
+        <button id="triggerButton">Trigger Event</button>
+        <button id="autoAddButton">Auto Add to Cart</button>
+        <button id="removeButton">Remove Event Listener</button>
+        <button id="customButton">Generate Custom Event</button>
+
+        <p id="triggerResult"></p>
+    </section>
+
+    <section id="popups">
+        <h2>5. JavaScript Popup Boxes</h2>
+
+        <p>JavaScript has three popup boxes: Alert, Confirm and Prompt.</p>
+
+        <button onclick="showAlert()">Alert Box</button>
+        <button onclick="confirmDemo()">Confirm Order</button>
+        <button onclick="askName()">Enter Customer Name</button>
+
+        <p id="customerResult"></p>
+    </section>
+
+    <section id="menu">
+        <h2>6. Food Menu and Shopping Cart</h2>
+
+        <p>Select your favourite food and add it to your cart.</p>
+
+        <input type="text" id="foodSearch" placeholder="Search food items">
+
+        <div class="food">
+            <h3>Veg Fried Rice</h3>
+            <p>Price: ₹80</p>
+            <button class="addButton" data-name="Veg Fried Rice" data-price="80">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Chicken Biryani</h3>
+            <p>Price: ₹150</p>
+            <button class="addButton" data-name="Chicken Biryani" data-price="150">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Masala Dosa</h3>
+            <p>Price: ₹60</p>
+            <button class="addButton" data-name="Masala Dosa" data-price="60">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Sandwich</h3>
+            <p>Price: ₹50</p>
+            <button class="addButton" data-name="Sandwich" data-price="50">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <h3>Fresh Juice</h3>
+            <p>Price: ₹40</p>
+            <button class="addButton" data-name="Fresh Juice" data-price="40">Add to Cart</button>
+        </div>
+
+        <h3>Your Shopping Cart</h3>
+
+        <div id="cart">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <p id="bill"></p>
+
+        <button id="placeOrderButton">Place Order</button>
+    </section>
+
+    <footer>
+        <p>RGUKT Campus Canteen - Web Technologies Lab Task 03</p>
+    </footer>
+
+</body>
+</html>
